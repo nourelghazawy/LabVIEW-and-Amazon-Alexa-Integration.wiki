@@ -54,7 +54,7 @@ Create Lambda Function:
 6. Choose "Use an existing role".
 7. Now under Existing role choose lambda_basic_execution.
 8. Press Create Function.
-9. Under the Function code Remove any code in the lambda_function.py, then copy and paste what's in the Python Code text file in the attachment.
+9. Under the Function code Remove any code in the lambda_function.py, then copy and paste what's in the Python Code text file uploaded.
 10. In the code specify your Access Key, Security Key and Region from step 2.
 11. In line 6 change the queue_url, to the ARN Specified in step 3
 12. In line 8 change the QueueName to the name specified in step 3.
@@ -65,7 +65,7 @@ Create Alexa Skill
 2. In the Alexa Developer Console press on Create Skill.
 3. Specify a Name like Robot_Hand then choose custom skill and provision your own, then on the top right Create Skill.
 4. Choose the Start from scratch template.
-5. In the JSON Editor delete everything in the editor. Copy and paste what's in the JSON code text file attached. Then Save Model.
+5. In the JSON Editor delete everything in the editor. Copy and paste what's in the JSON code text file uploaded. Then Save Model.
 6. Choose End Point, Select AWS Lambda ARN, record your Alexa Skill ID (you will use this in your Lambda Function).
 7. Now Go back to your Lambda function created previously to link it with this skill.
 8. In the Designer Tab Choose Alexa Skills Kit, this says that you want the skill to be able to trigger this function.
